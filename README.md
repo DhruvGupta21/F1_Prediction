@@ -59,7 +59,7 @@ We aim to predict qualifying lap times in Formula 1 using a driver–circuit spe
     <img src="Images/2022.png" alt="ham">
 </a>
 
-[Full Project](https://github.com/SusannaJoseph49/F1_Prediction)
+[Full Project](https://github.com/DhruvGupta21/F1_Prediction)
 
 
 ## Getting Started
